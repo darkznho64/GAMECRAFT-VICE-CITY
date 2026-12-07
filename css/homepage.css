@@ -99,18 +99,6 @@ main img:first-child {
     object-fit: cover;
     display: block;
 }
-
-main img:nth-child(2) {
-    position: absolute;
-    width: 55%;
-    height: 100%;
-    object-fit: contain;
-    left: 50%;
-    top: 0;
-    transform: translateX(-50%);
-    pointer-events: none;
-}
-
 main img:nth-child(3) {
     position: absolute;
     width: 130px;

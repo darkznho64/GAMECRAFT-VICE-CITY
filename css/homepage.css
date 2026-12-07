@@ -99,7 +99,7 @@ main img:first-child {
     object-fit: cover;
     display: block;
 }
-main img:nth-child(3) {
+main img:nth-child(2) {
     position: absolute;
     width: 130px;
     top: -45px;
